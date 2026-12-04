@@ -1,0 +1,51 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>目标检测</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 32, flex: 1 }}>
+        <Box style={{ width: '42%', flexDirection: 'column', gap: 20, justifyContent: 'center' }}>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 20, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#2563EB', fontWeight: 'bold' }}>输出是什么</Text>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.6 }}>
+                    每个目标输出一个<span style={{ fontWeight: 'bold' }}>矩形框 (x, y, w, h)</span> + <span style={{ fontWeight: 'bold' }}>类别标签</span> + <span style={{ fontWeight: 'bold' }}>置信度</span>
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    例如：检测到 3 个零件，分别是螺丝(0.95)、螺丝(0.92)、垫片(0.88)
+                </Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 20, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#15803D', fontWeight: 'bold' }}>适合的工业场景</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 产线零件计数与分类</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 表面缺陷定位（划痕、凹陷）</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 装配缺件检测（是否漏装螺丝）</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 包装内物品完整性检查</Text>
+                </Box>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 20, justifyContent: 'center' }}>
+            <Box style={{ background: '#0F172A', borderRadius: 8, padding: 20, flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>优点</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 17, color: '#E2E8F0' }}>· 速度快（YOLO 可达 30+ FPS）</Text>
+                    <Text style={{ fontSize: 17, color: '#E2E8F0' }}>· 天然给出位置信息，直观可用</Text>
+                    <Text style={{ fontSize: 17, color: '#E2E8F0' }}>· 模型成熟，开源生态完善</Text>
+                </Box>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 20, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>缺点</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 矩形框精度不够——无法精确到轮廓边缘</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 密集小目标检测能力有限</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 需要大量标注数据训练</Text>
+                </Box>
+            </Box>
+            <Box style={{ padding: '12px 16px', background: '#EFF6FF', borderRadius: 8, border: '1px solid #BFDBFE' }}>
+                <Text style={{ fontSize: 16, color: '#1E40AF', lineHeight: 1.5 }}>
+                    <span style={{ fontWeight: 'bold' }}>选型提示：</span>只需"有没有、在哪里"时选目标检测；需要精确尺寸或形状时升级到分割。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

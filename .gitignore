@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# 数据与输出（按需调整）
+outputs/
+data/*.csv
+data/*.xlsx
+data/raw/
+
+# 内嵌 git 仓库（克隆的数据集）
+data/loghub/
+
+# 系统
+.DS_Store
+Thumbs.db

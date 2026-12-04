@@ -1,0 +1,64 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 24 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>机器视觉四大核心任务</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 20, flex: 1 }}>
+        <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 12, padding: 24, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 16 }}>
+            <Box style={{ width: 48, height: 48, borderRadius: 10, background: '#EFF6FF', justifyContent: 'center', alignItems: 'center' }}>
+                <FAIcon name='search' style={{ fill: '#2563EB', width: 28, height: 28 }} />
+            </Box>
+            <Text style={{ fontSize: 24, color: '#0F172A', fontWeight: 'bold' }}>目标检测</Text>
+            <Text style={{ fontSize: 16, color: '#64748B' }}>回答"有什么、在哪里"</Text>
+            <Box style={{ flexDirection: 'column', gap: 8, marginTop: 8 }}>
+                <Text style={{ fontSize: 16, color: '#334155' }}>输出：<span style={{ fontWeight: 'bold' }}>矩形框 + 类别</span></Text>
+                <Text style={{ fontSize: 16, color: '#334155' }}>场景：零件计数、缺陷定位</Text>
+            </Box>
+            <Box style={{ marginTop: 'auto', padding: '8px 12px', background: '#F1F5F9', borderRadius: 6 }}>
+                <Text style={{ fontSize: 14, color: '#64748B' }}>代表算法：YOLO 系列</Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 12, padding: 24, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 16 }}>
+            <Box style={{ width: 48, height: 48, borderRadius: 10, background: '#FFF7ED', justifyContent: 'center', alignItems: 'center' }}>
+                <FAIcon name='layer-group' style={{ fill: '#EA580C', width: 28, height: 28 }} />
+            </Box>
+            <Text style={{ fontSize: 24, color: '#0F172A', fontWeight: 'bold' }}>图像分割</Text>
+            <Text style={{ fontSize: 16, color: '#64748B' }}>回答"每个像素属于什么"</Text>
+            <Box style={{ flexDirection: 'column', gap: 8, marginTop: 8 }}>
+                <Text style={{ fontSize: 16, color: '#334155' }}>输出：<span style={{ fontWeight: 'bold' }}>像素级掩码</span></Text>
+                <Text style={{ fontSize: 16, color: '#334155' }}>场景：尺寸测量、区域提取</Text>
+            </Box>
+            <Box style={{ marginTop: 'auto', padding: '8px 12px', background: '#F1F5F9', borderRadius: 6 }}>
+                <Text style={{ fontSize: 14, color: '#64748B' }}>语义分割 / 实例分割</Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 12, padding: 24, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 16 }}>
+            <Box style={{ width: 48, height: 48, borderRadius: 10, background: '#F0FDF4', justifyContent: 'center', alignItems: 'center' }}>
+                <FAIcon name='map-pin' style={{ fill: '#15803D', width: 28, height: 28 }} />
+            </Box>
+            <Text style={{ fontSize: 24, color: '#0F172A', fontWeight: 'bold' }}>关键点检测</Text>
+            <Text style={{ fontSize: 16, color: '#64748B' }}>回答"关键位置在哪"</Text>
+            <Box style={{ flexDirection: 'column', gap: 8, marginTop: 8 }}>
+                <Text style={{ fontSize: 16, color: '#334155' }}>输出：<span style={{ fontWeight: 'bold' }}>坐标点集合</span></Text>
+                <Text style={{ fontSize: 16, color: '#334155' }}>场景：对位、装配、姿态估计</Text>
+            </Box>
+            <Box style={{ marginTop: 'auto', padding: '8px 12px', background: '#F1F5F9', borderRadius: 6 }}>
+                <Text style={{ fontSize: 14, color: '#64748B' }}>如零件角点、焊点定位</Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 12, padding: 24, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 16 }}>
+            <Box style={{ width: 48, height: 48, borderRadius: 10, background: '#FDF4FF', justifyContent: 'center', alignItems: 'center' }}>
+                <FAIcon name='font' style={{ fill: '#7C3AED', width: 28, height: 28 }} />
+            </Box>
+            <Text style={{ fontSize: 24, color: '#0F172A', fontWeight: 'bold' }}>OCR 文字识别</Text>
+            <Text style={{ fontSize: 16, color: '#64748B' }}>回答"图里写了什么字"</Text>
+            <Box style={{ flexDirection: 'column', gap: 8, marginTop: 8 }}>
+                <Text style={{ fontSize: 16, color: '#334155' }}>输出：<span style={{ fontWeight: 'bold' }}>文本字符串</span></Text>
+                <Text style={{ fontSize: 16, color: '#334155' }}>场景：标签读取、序列号追溯</Text>
+            </Box>
+            <Box style={{ marginTop: 'auto', padding: '8px 12px', background: '#F1F5F9', borderRadius: 6 }}>
+                <Text style={{ fontSize: 14, color: '#64748B' }}>PaddleOCR / Tesseract</Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

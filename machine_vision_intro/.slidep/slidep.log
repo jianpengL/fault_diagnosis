@@ -1,0 +1,65 @@
+=== boot pid=37552 ts=2026-11-12 09:46:13.789 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js create 机器视觉入门.pptx ===
+[2026-11-12 09:46:13.788] [INFO ] [pid=37552] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+=== boot pid=43728 ts=2026-11-12 09:49:55.137 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/01.slide ===
+[2026-11-12 09:49:55.136] [INFO ] [pid=43728] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:49:55.193] [INFO ] [pid=43728] [slide-version] fileId=sid_mwcw version=0 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=49792 ts=2026-11-12 09:51:31.091 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/02.slide ===
+[2026-11-12 09:51:31.090] [INFO ] [pid=49792] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:51:31.148] [INFO ] [pid=49792] [slide-version] fileId=sid_mwcw version=1 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=50492 ts=2026-11-12 09:52:23.495 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/03.slide ===
+[2026-11-12 09:52:23.494] [INFO ] [pid=50492] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:52:23.568] [INFO ] [pid=50492] [slide-version] fileId=sid_mwcw version=2 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=42704 ts=2026-11-12 09:53:06.833 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/04.slide ===
+[2026-11-12 09:53:06.833] [INFO ] [pid=42704] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:53:06.890] [INFO ] [pid=42704] [slide-version] fileId=sid_mwcw version=3 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=49216 ts=2026-11-12 09:56:22.689 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/05.slide ===
+[2026-11-12 09:56:22.688] [INFO ] [pid=49216] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:56:22.744] [INFO ] [pid=49216] [slide-version] fileId=sid_mwcw version=4 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=52124 ts=2026-11-12 09:56:56.317 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/06.slide ===
+[2026-11-12 09:56:56.317] [INFO ] [pid=52124] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:56:56.372] [INFO ] [pid=52124] [slide-version] fileId=sid_mwcw version=5 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=52476 ts=2026-11-12 09:57:27.779 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/07.slide ===
+[2026-11-12 09:57:27.779] [INFO ] [pid=52476] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:57:27.835] [INFO ] [pid=52476] [slide-version] fileId=sid_mwcw version=6 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=52284 ts=2026-11-12 09:58:17.212 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/08.slide ===
+[2026-11-12 09:58:17.211] [INFO ] [pid=52284] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:58:17.269] [INFO ] [pid=52284] [slide-version] fileId=sid_mwcw version=7 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=53416 ts=2026-11-12 09:59:53.021 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/09.slide ===
+[2026-11-12 09:59:53.020] [INFO ] [pid=53416] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 09:59:53.077] [INFO ] [pid=53416] [slide-version] fileId=sid_mwcw version=8 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=53616 ts=2026-11-12 10:00:57.859 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-11-12 10:00:57.858] [INFO ] [pid=53616] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:00:57.911] [INFO ] [pid=53616] [slide-version] fileId=sid_mwcw version=8 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=29144 ts=2026-11-12 10:02:20.176 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/10.slide ===
+[2026-11-12 10:02:20.175] [INFO ] [pid=29144] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:02:20.230] [INFO ] [pid=29144] [slide-version] fileId=sid_mwcw version=9 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=54492 ts=2026-11-12 10:03:11.439 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/11.slide ===
+[2026-11-12 10:03:11.438] [INFO ] [pid=54492] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:03:11.495] [INFO ] [pid=54492] [slide-version] fileId=sid_mwcw version=0 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=54556 ts=2026-11-12 10:04:43.771 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/12.slide ===
+[2026-11-12 10:04:43.770] [INFO ] [pid=54556] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:04:43.827] [INFO ] [pid=54556] [slide-version] fileId=sid_mwcw version=1 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=55980 ts=2026-11-12 10:06:19.656 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/12.slide --page-index 11 ===
+[2026-11-12 10:06:19.655] [INFO ] [pid=55980] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:06:19.715] [INFO ] [pid=55980] [slide-version] fileId=sid_mwcw version=2 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=59376 ts=2026-11-12 10:08:27.910 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/13.slide ===
+[2026-11-12 10:08:27.909] [INFO ] [pid=59376] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:08:27.964] [INFO ] [pid=59376] [slide-version] fileId=sid_mwcw version=3 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=22684 ts=2026-11-12 10:10:06.980 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/14.slide ===
+[2026-11-12 10:10:06.979] [INFO ] [pid=22684] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:10:07.044] [INFO ] [pid=22684] [slide-version] fileId=sid_mwcw version=4 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=60440 ts=2026-11-12 10:11:29.705 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/15.slide ===
+[2026-11-12 10:11:29.705] [INFO ] [pid=60440] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:11:29.762] [INFO ] [pid=60440] [slide-version] fileId=sid_mwcw version=5 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=59032 ts=2026-11-12 10:13:04.647 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/16.slide ===
+[2026-11-12 10:13:04.646] [INFO ] [pid=59032] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:13:04.700] [INFO ] [pid=59032] [slide-version] fileId=sid_mwcw version=6 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=26728 ts=2026-11-12 10:14:00.009 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/17.slide ===
+[2026-11-12 10:14:00.008] [INFO ] [pid=26728] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:14:00.068] [INFO ] [pid=26728] [slide-version] fileId=sid_mwcw version=7 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=62404 ts=2026-11-12 10:16:01.638 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/18.slide ===
+[2026-11-12 10:16:01.637] [INFO ] [pid=62404] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:16:01.694] [INFO ] [pid=62404] [slide-version] fileId=sid_mwcw version=8 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx
+=== boot pid=62824 ts=2026-11-12 10:16:44.325 cwd=D:\MSE\workspace\fault_diagnosis\machine_vision_intro argv=C:\Users\刘建鹏\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 机器视觉入门.pptx --dsl-file slides/19.slide ===
+[2026-11-12 10:16:44.324] [INFO ] [pid=62824] [server-url] baseUrl=http://localhost:39099 source=portFile(C:\Users\刘建鹏\.workbuddy\tencent-docs-engine.port)
+[2026-11-12 10:16:44.380] [INFO ] [pid=62824] [slide-version] fileId=sid_mwcw version=9 filePath=D:\MSE\workspace\fault_diagnosis\machine_vision_intro\机器视觉入门.pptx

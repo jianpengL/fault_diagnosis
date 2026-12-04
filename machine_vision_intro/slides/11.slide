@@ -1,0 +1,63 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>任务选型：按需选择，不要过度设计</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 24, flex: 1 }}>
+        <Box style={{ width: '32%', flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+            <Box style={{ background: '#0F172A', borderRadius: 8, padding: 20, flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>选型三原则</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>
+                    <span style={{ color: '#EA580C', fontWeight: 'bold' }}>① 光学优先</span><br />
+                    先解决"看得见"，再谈"算得准"
+                </Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>
+                    <span style={{ color: '#EA580C', fontWeight: 'bold' }}>② 传统算法优先</span><br />
+                    能用阈值/模板匹配就别上深度学习
+                </Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>
+                    <span style={{ color: '#EA580C', fontWeight: 'bold' }}>③ 最简任务优先</span><br />
+                    能检测就不分割，能分割就不关键点
+                </Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 22, color: '#334155', fontWeight: 'bold' }}>选型决策路径</Text>
+            <Box style={{ flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: '14px 16px', background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <Box style={{ width: 28, height: 28, borderRadius: 6, background: '#EFF6FF', justifyContent: 'center', alignItems: 'center' }}>
+                        <Text style={{ fontSize: 14, color: '#2563EB', fontWeight: 'bold' }}>Q1</Text>
+                    </Box>
+                    <Text style={{ fontSize: 18, color: '#334155', flex: 1 }}>只需判断<span style={{ fontWeight: 'bold' }}>有没有 / 在哪</span>？</Text>
+                    <Text style={{ fontSize: 16, color: '#2563EB', fontWeight: 'bold' }}>→ 目标检测</Text>
+                </Box>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: '14px 16px', background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <Box style={{ width: 28, height: 28, borderRadius: 6, background: '#FFF7ED', justifyContent: 'center', alignItems: 'center' }}>
+                        <Text style={{ fontSize: 14, color: '#EA580C', fontWeight: 'bold' }}>Q2</Text>
+                    </Box>
+                    <Text style={{ fontSize: 18, color: '#334155', flex: 1 }}>需要<span style={{ fontWeight: 'bold' }}>精确轮廓 / 尺寸测量</span>？</Text>
+                    <Text style={{ fontSize: 16, color: '#EA580C', fontWeight: 'bold' }}>→ 分割</Text>
+                </Box>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: '14px 16px', background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <Box style={{ width: 28, height: 28, borderRadius: 6, background: '#F0FDF4', justifyContent: 'center', alignItems: 'center' }}>
+                        <Text style={{ fontSize: 14, color: '#15803D', fontWeight: 'bold' }}>Q3</Text>
+                    </Box>
+                    <Text style={{ fontSize: 18, color: '#334155', flex: 1 }}>只需几个<span style={{ fontWeight: 'bold' }}>关键位置坐标</span>？</Text>
+                    <Text style={{ fontSize: 16, color: '#15803D', fontWeight: 'bold' }}>→ 关键点检测</Text>
+                </Box>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: '14px 16px', background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <Box style={{ width: 28, height: 28, borderRadius: 6, background: '#FDF4FF', justifyContent: 'center', alignItems: 'center' }}>
+                        <Text style={{ fontSize: 14, color: '#7C3AED', fontWeight: 'bold' }}>Q4</Text>
+                    </Box>
+                    <Text style={{ fontSize: 18, color: '#334155', flex: 1 }}>需要读取<span style={{ fontWeight: 'bold' }}>文字 / 数字</span>？</Text>
+                    <Text style={{ fontSize: 16, color: '#7C3AED', fontWeight: 'bold' }}>→ OCR</Text>
+                </Box>
+            </Box>
+            <Box style={{ padding: '12px 16px', background: '#FFF7ED', borderRadius: 8, border: '1px solid #FED7AA' }}>
+                <Text style={{ fontSize: 16, color: '#9A3412', lineHeight: 1.5 }}>
+                    <span style={{ fontWeight: 'bold' }}>关键提醒：</span>实际项目中，<span style={{ fontWeight: 'bold' }}>70% 的需求目标检测 + 传统算法就能解决</span>。不要一上来就分割。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

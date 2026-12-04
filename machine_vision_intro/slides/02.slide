@@ -1,0 +1,37 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'row', gap: 60 }}>
+    <Box style={{ width: '32%', height: '100%', flexDirection: 'column', justifyContent: 'flex-start', paddingTop: 20 }}>
+        <Text style={{ fontSize: 16, color: '#EA580C', fontWeight: 'bold', letterSpacing: '3px' }}>CONTENTS</Text>
+        <Text style={{ fontSize: 40, color: '#0F172A', fontWeight: 'bold', marginTop: 12 }}>目录</Text>
+        <Box style={{ height: 2, width: 60, background: '#EA580C', marginTop: 16 }} />
+        <Text style={{ fontSize: 16, color: '#64748B', marginTop: 24, lineHeight: 1.6 }}>
+            机器视觉任务认知<br />与工业落地实践指南
+        </Text>
+    </Box>
+    <Box style={{ flex: 1, height: '100%', flexDirection: 'column', gap: 0, justifyContent: 'center' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', padding: '14px 0', borderBottom: '1px solid #E2E8F0' }}>
+            <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold', width: 48 }}>01</Text>
+            <Text style={{ fontSize: 18, color: '#0F172A', flex: 1 }}>基础介绍：什么是机器视觉</Text>
+            <Text style={{ fontSize: 14, color: '#94A3B8' }}>P03</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', padding: '14px 0', borderBottom: '1px solid #E2E8F0' }}>
+            <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold', width: 48 }}>02</Text>
+            <Text style={{ fontSize: 18, color: '#0F172A', flex: 1 }}>核心任务：检测 · 分割 · 关键点 · OCR</Text>
+            <Text style={{ fontSize: 14, color: '#94A3B8' }}>P05-P12</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', padding: '14px 0', borderBottom: '1px solid #E2E8F0' }}>
+            <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold', width: 48 }}>03</Text>
+            <Text style={{ fontSize: 18, color: '#0F172A', flex: 1 }}>任务对比与选型策略</Text>
+            <Text style={{ fontSize: 14, color: '#94A3B8' }}>P13-P14</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', padding: '14px 0', borderBottom: '1px solid #E2E8F0' }}>
+            <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold', width: 48 }}>04</Text>
+            <Text style={{ fontSize: 18, color: '#0F172A', flex: 1 }}>工业落地：干扰 · 部署 · 组合 · 流程</Text>
+            <Text style={{ fontSize: 14, color: '#94A3B8' }}>P15-P19</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', padding: '14px 0', borderBottom: '1px solid #E2E8F0' }}>
+            <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold', width: 48 }}>05</Text>
+            <Text style={{ fontSize: 18, color: '#0F172A', flex: 1 }}>误区与问答</Text>
+            <Text style={{ fontSize: 14, color: '#94A3B8' }}>P20-P21</Text>
+        </Box>
+    </Box>
+</Slide>

@@ -1,0 +1,27 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#0F172A', padding: '60px 60px 60px 60px', flexDirection: 'column', justifyContent: 'center', alignItems: 'center' }}>
+    <Box style={{ flexDirection: 'column', alignItems: 'center', gap: 32 }}>
+        <Box style={{ width: 80, height: 80, borderRadius: 20, background: '#EA580C', justifyContent: 'center', alignItems: 'center' }}>
+            <FAIcon name='question' style={{ fill: '#FFFFFF', width: 48, height: 48 }} />
+        </Box>
+        <Text style={{ fontSize: 56, color: '#FFFFFF', fontWeight: 'bold' }}>Q & A</Text>
+        <Box style={{ height: 2, width: 80, background: '#EA580C' }} />
+        <Text style={{ fontSize: 22, color: '#94A3B8', textAlign: 'center', lineHeight: 1.6 }}>
+            机器视觉不是"选个模型跑一下"<br />
+            而是"光学 + 算法 + 工程的系统问题"
+        </Text>
+        <Box style={{ marginTop: 16, flexDirection: 'row', gap: 32 }}>
+            <Box style={{ flexDirection: 'column', alignItems: 'center', gap: 6 }}>
+                <FAIcon name='camera' style={{ fill: '#2563EB', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#64748B' }}>光学优先</Text>
+            </Box>
+            <Box style={{ flexDirection: 'column', alignItems: 'center', gap: 6 }}>
+                <FAIcon name='cog' style={{ fill: '#334155', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#64748B' }}>传统优先</Text>
+            </Box>
+            <Box style={{ flexDirection: 'column', alignItems: 'center', gap: 6 }}>
+                <FAIcon name='list' style={{ fill: '#EA580C', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#64748B' }}>按需选择</Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

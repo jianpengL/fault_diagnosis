@@ -1,0 +1,234 @@
+{
+  "annotators": [
+    "chen",
+    "liujianpeng"
+  ],
+  "n": 9,
+  "items": [
+    {
+      "task_id": "bgl_normal_0060",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "1",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "n",
+          "y"
+        ]
+      }
+    },
+    {
+      "task_id": "bgl_normal_0062",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "1",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "y",
+          "n"
+        ]
+      }
+    },
+    {
+      "task_id": "bgl_normal_0103",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "1",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "n",
+          "y"
+        ]
+      }
+    },
+    {
+      "task_id": "bgl_normal_0159",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "1",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "n",
+          "y"
+        ]
+      }
+    },
+    {
+      "task_id": "hdfs_anomaly_185535919357_0595",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "1",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "n",
+          "y"
+        ]
+      }
+    },
+    {
+      "task_id": "hdfs_anomaly_267211418720_0302",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "0",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "y",
+          "n"
+        ]
+      }
+    },
+    {
+      "task_id": "hdfs_anomaly_759644369920_0409",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "2",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "y",
+          "n"
+        ]
+      }
+    },
+    {
+      "task_id": "hdfs_anomaly_894319819684_0053",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "3",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "y",
+          "n"
+        ]
+      }
+    },
+    {
+      "task_id": "hdfs_normal_0010",
+      "chen": {
+        "root_cause_ok": "y",
+        "level_ok": "n",
+        "hallucination_ok": "y",
+        "corrected_level": "1",
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "liujianpeng": {
+        "root_cause_ok": "y",
+        "level_ok": "y",
+        "hallucination_ok": "y",
+        "corrected_level": null,
+        "corrected_root_cause": null,
+        "comment": null
+      },
+      "diff_fields": {
+        "level_ok": [
+          "n",
+          "y"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# 因果鲁棒性故障诊断前端主题（锁定浅色外观）
+[theme]
+base = "light"
+primaryColor = "#1565c0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fa"
+textColor = "#262730"
+borderColor = "#dde3ea"
+baseRadius = "0.5rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#1565c0", "#2e7d32", "#ef6c00", "#c62828", "#6a4c93", "#00838f"]

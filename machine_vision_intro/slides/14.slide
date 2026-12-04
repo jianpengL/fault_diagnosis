@@ -1,0 +1,72 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>学术指标 vs 工厂指标</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 24, flex: 1 }}>
+        <Box style={{ width: '48%', flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 22, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 12 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                    <FAIcon name='graduation-cap' style={{ fill: '#2563EB', width: 28, height: 28 }} />
+                    <Text style={{ fontSize: 22, color: '#2563EB', fontWeight: 'bold' }}>学术论文关注的</Text>
+                </Box>
+                <Box style={{ flexDirection: 'column', gap: 8 }}>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 80 }}>mAP</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>平均精度均值——一个综合分数</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 80 }}>F1 Score</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>Precision 和 Recall 的调和</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 80 }}>IoU</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>交并比——框/掩码重合度</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 80 }}>FPS</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>每秒处理帧数</Text>
+                    </Box>
+                </Box>
+                <Text style={{ fontSize: 16, color: '#94A3B8', lineHeight: 1.5 }}>假设：测试集分布与训练集一致</Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 22, border: '1px solid #EA580C', flexDirection: 'column', gap: 12 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                    <FAIcon name='industry' style={{ fill: '#EA580C', width: 28, height: 28 }} />
+                    <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>工厂实际关注的</Text>
+                </Box>
+                <Box style={{ flexDirection: 'column', gap: 8 }}>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 100 }}>漏检率</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>→ 不良品流出，<span style={{ color: '#EA580C', fontWeight: 'bold' }}>零容忍</span></Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 100 }}>过杀率</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>→ 良品被拒，成本浪费</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 100 }}>节拍时间</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>→ 单件检测耗时需 &lt; 产线节拍</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 100 }}>MTBF</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>→ 系统平均无故障运行时间</Text>
+                    </Box>
+                    <Box style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                        <Text style={{ fontSize: 18, color: '#334155', fontWeight: 'bold', width: 100 }}>换型时间</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>→ 切换产品型号的调试耗时</Text>
+                    </Box>
+                </Box>
+                <Text style={{ fontSize: 16, color: '#94A3B8', lineHeight: 1.5 }}>现实：测试集与现场永远有分布偏移</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ marginTop: 16, padding: '14px 20px', background: '#0F172A', borderRadius: 8, flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+        <FAIcon name='exclamation-triangle' style={{ fill: '#EA580C', width: 28, height: 28 }} />
+        <Text style={{ fontSize: 18, color: '#E2E8F0', lineHeight: 1.5 }}>
+            mAP 95% 的模型在工厂可能<span style={{ color: '#EA580C', fontWeight: 'bold' }}>漏检率 2%</span>——工厂要求漏检率 &lt; 0.1%。指标不同，结论完全不同。
+        </Text>
+    </Box>
+</Slide>

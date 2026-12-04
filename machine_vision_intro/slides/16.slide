@@ -1,0 +1,67 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>组合方案：多任务串联才是实战</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: 20, flex: 1 }}>
+        <Box style={{ flexDirection: 'row', gap: 0, alignItems: 'center', justifyContent: 'center' }}>
+            <Box style={{ background: '#2563EB', borderRadius: 8, padding: '16px 24px', flexDirection: 'column', alignItems: 'center', gap: 6, width: 180 }}>
+                <FAIcon name='camera' style={{ fill: '#FFFFFF', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold' }}>图像采集</Text>
+                <Text style={{ fontSize: 13, color: '#BFDBFE' }}>工业相机</Text>
+            </Box>
+            <FAIcon name='arrow-right' style={{ fill: '#94A3B8', width: 24, height: 24 }} />
+            <Box style={{ background: '#334155', borderRadius: 8, padding: '16px 24px', flexDirection: 'column', alignItems: 'center', gap: 6, width: 180 }}>
+                <FAIcon name='cog' style={{ fill: '#FFFFFF', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold' }}>预处理</Text>
+                <Text style={{ fontSize: 13, color: '#94A3B8' }}>传统算法粗筛</Text>
+            </Box>
+            <FAIcon name='arrow-right' style={{ fill: '#94A3B8', width: 24, height: 24 }} />
+            <Box style={{ background: '#EA580C', borderRadius: 8, padding: '16px 24px', flexDirection: 'column', alignItems: 'center', gap: 6, width: 180 }}>
+                <FAIcon name='search' style={{ fill: '#FFFFFF', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold' }}>目标检测</Text>
+                <Text style={{ fontSize: 13, color: '#FED7AA' }}>定位 + 分类</Text>
+            </Box>
+            <FAIcon name='arrow-right' style={{ fill: '#94A3B8', width: 24, height: 24 }} />
+            <Box style={{ background: '#7C3AED', borderRadius: 8, padding: '16px 24px', flexDirection: 'column', alignItems: 'center', gap: 6, width: 180 }}>
+                <FAIcon name='font' style={{ fill: '#FFFFFF', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold' }}>OCR</Text>
+                <Text style={{ fontSize: 13, color: '#DDD6FE' }}>读取序列号</Text>
+            </Box>
+            <FAIcon name='arrow-right' style={{ fill: '#94A3B8', width: 24, height: 24 }} />
+            <Box style={{ background: '#15803D', borderRadius: 8, padding: '16px 24px', flexDirection: 'column', alignItems: 'center', gap: 6, width: 180 }}>
+                <FAIcon name='check-circle' style={{ fill: '#FFFFFF', width: 28, height: 28 }} />
+                <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold' }}>判定输出</Text>
+                <Text style={{ fontSize: 13, color: '#BBF7D0' }}>OK / NG</Text>
+            </Box>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 24, flex: 1 }}>
+            <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: 20, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 20, color: '#0F172A', fontWeight: 'bold' }}>典型案例：电池外观检测</Text>
+                <Box style={{ flexDirection: 'column', gap: 8 }}>
+                    <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.5 }}>
+                        <span style={{ color: '#EA580C', fontWeight: 'bold' }}>Step 1</span> 模板匹配定位电池区域（传统）
+                    </Text>
+                    <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.5 }}>
+                        <span style={{ color: '#EA580C', fontWeight: 'bold' }}>Step 2</span> 目标检测找表面缺陷（深度学习）
+                    </Text>
+                    <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.5 }}>
+                        <span style={{ color: '#EA580C', fontWeight: 'bold' }}>Step 3</span> OCR 读取喷码序列号
+                    </Text>
+                    <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.5 }}>
+                        <span style={{ color: '#EA580C', fontWeight: 'bold' }}>Step 4</span> 关键点检测测尺寸偏差
+                    </Text>
+                </Box>
+            </Box>
+            <Box style={{ flex: 1, background: '#0F172A', borderRadius: 8, padding: 20, flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>组合原则</Text>
+                <Box style={{ flexDirection: 'column', gap: 8 }}>
+                    <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.5 }}>· <span style={{ fontWeight: 'bold' }}>粗→细</span>：先粗筛排除大部分良品</Text>
+                    <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.5 }}>· <span style={{ fontWeight: 'bold' }}>传统→DL</span>：传统做定位，DL 做判别</Text>
+                    <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.5 }}>· <span style={{ fontWeight: 'bold' }}>并行→串行</span>：独立任务并行，依赖任务串行</Text>
+                    <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.5 }}>· <span style={{ fontWeight: 'bold' }}>降级策略</span>：DL 挂了→传统兜底</Text>
+                </Box>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

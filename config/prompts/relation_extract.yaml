@@ -1,0 +1,17 @@
+name: relation_extract
+version: "1.0"
+description: LLM 关系抽取 Prompt，判断每条证据与根因假设的关系。
+template: |
+  给定根因假设 R 与一条证据 e：
+  根因 R：{root_cause}
+  证据 e：{evidence_content}（来源：{evidence_source}）
+
+  请判断证据 e 对根因 R 的关系，三选一：
+  - supports：证据支持/佐证根因 R
+  - contradicts：证据反驳/否定根因 R
+  - irrelevant：证据与根因 R 无关
+
+  同时给出一个置信度 confidence ∈ [0,1]，表示你对该关系判断的把握程度。
+
+  输出 JSON：
+  {{"relation": "supports|contradicts|irrelevant", "confidence": 0.0}}

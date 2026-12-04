@@ -1,0 +1,29 @@
+{
+  "annotators": [
+    "liujianpeng",
+    "chen"
+  ],
+  "n": 4,
+  "items": [
+    {
+      "task_id": "hdfs_anomaly_283920766134_1425#ev0",
+      "liujianpeng": "supports",
+      "chen": "irrelevant"
+    },
+    {
+      "task_id": "hdfs_normal_0040#ev0",
+      "liujianpeng": "supports",
+      "chen": "irrelevant"
+    },
+    {
+      "task_id": "hdfs_normal_0040#ev2",
+      "liujianpeng": "supports",
+      "chen": "irrelevant"
+    },
+    {
+      "task_id": "hdfs_normal_0118#ev2",
+      "liujianpeng": "supports",
+      "chen": "irrelevant"
+    }
+  ]
+}

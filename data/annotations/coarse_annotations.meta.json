@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-11-06T05:50:34.269865+00:00",
+  "datasets": [
+    "bgl",
+    "hdfs"
+  ],
+  "total": 4000,
+  "per_dataset": {
+    "bgl": 2000,
+    "hdfs": 2000
+  },
+  "subsets": {
+    "param_optimization": 1600,
+    "validation": 400,
+    "fine_annotation": 200
+  },
+  "level_dist": {
+    "0": 400,
+    "1": 307,
+    "2": 1362,
+    "3": 1931
+  },
+  "fault_type_dist": {
+    "disk": 70,
+    "memory": 878,
+    "network": 1837,
+    "service_crash": 1215
+  },
+  "seed": {
+    "opt_val": 42,
+    "fine": 1337
+  }
+}

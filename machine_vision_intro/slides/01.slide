@@ -1,0 +1,20 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: 0, flexDirection: 'row' }}>
+    <Box style={{ width: '55%', height: '100%', position: 'relative', overflow: 'hidden' }}>
+        <Image src="assets/cover.png" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        <Box style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', background: 'linear-gradient(135deg, rgba(15,23,42,0.7) 0%, rgba(51,65,85,0.3) 60%, transparent 100%)' }} />
+    </Box>
+    <Box style={{ width: '45%', height: '100%', padding: '80px 60px 60px 50px', flexDirection: 'column', justifyContent: 'center', background: '#F8FAFC' }}>
+        <Text style={{ fontSize: 16, color: '#EA580C', fontWeight: 'bold', letterSpacing: '3px' }}>MACHINE VISION 101</Text>
+        <Box style={{ height: 2, width: 48, background: '#EA580C', marginTop: 16, marginBottom: 32 }} />
+        <Text style={{ fontSize: 52, color: '#0F172A', fontWeight: 'bold', lineHeight: 1.2 }}>
+            机器视觉入门
+        </Text>
+        <Text style={{ fontSize: 24, color: '#334155', marginTop: 16, lineHeight: 1.4 }}>
+            从任务认知到工业落地
+        </Text>
+        <Box style={{ marginTop: 40, flexDirection: 'column', gap: 8 }}>
+            <Text style={{ fontSize: 16, color: '#64748B' }}>面向零基础 · 通俗易懂 · 工业实战导向</Text>
+            <Text style={{ fontSize: 14, color: '#94A3B8' }}>2026.11</Text>
+        </Box>
+    </Box>
+</Slide>

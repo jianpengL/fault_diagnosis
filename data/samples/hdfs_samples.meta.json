@@ -1,0 +1,23 @@
+{
+  "dataset": "hdfs",
+  "raw": "data\\raw\\hdfs",
+  "out": "D:\\MSE\\workspace\\fault_diagnosis\\data\\samples\\hdfs_samples.json",
+  "n": 2000,
+  "window_min": 30,
+  "max_lines_per_session": 60,
+  "max_lines": 0,
+  "drain": true,
+  "seed": 42,
+  "stratified": true,
+  "level_dist": {
+    "2": 1362,
+    "1": 307,
+    "3": 131,
+    "0": 200
+  },
+  "fault_type_dist": {
+    "service_crash": 971,
+    "network": 959,
+    "disk": 70
+  }
+}

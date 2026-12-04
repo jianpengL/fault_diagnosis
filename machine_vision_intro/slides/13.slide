@@ -1,0 +1,61 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>传统算法 vs 深度学习</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 0, flex: 1 }}>
+        <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: 24, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 14 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                <Box style={{ width: 40, height: 40, borderRadius: 8, background: '#F1F5F9', justifyContent: 'center', alignItems: 'center' }}>
+                    <FAIcon name='cog' style={{ fill: '#334155', width: 24, height: 24 }} />
+                </Box>
+                <Text style={{ fontSize: 24, color: '#334155', fontWeight: 'bold' }}>传统算法</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#64748B' }}>阈值/边缘/模板匹配/形态学/Hough变换</Text>
+            <Box style={{ flexDirection: 'column', gap: 8 }}>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ 无需训练数据，即写即用</Text>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ 可解释、可调试——每步原理清晰</Text>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ CPU 即可运行，无需 GPU</Text>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ 确定性——同输入同输出</Text>
+            </Box>
+            <Box style={{ flexDirection: 'column', gap: 6, marginTop: 8 }}>
+                <Text style={{ fontSize: 17, color: '#EA580C' }}>✗ 复杂场景泛化差</Text>
+                <Text style={{ fontSize: 17, color: '#EA580C' }}>✗ 需人工调参，场景一变就重写</Text>
+                <Text style={{ fontSize: 17, color: '#EA580C' }}>✗ 难以处理多类别同时检测</Text>
+            </Box>
+            <Box style={{ marginTop: 'auto', padding: '10px 14px', background: '#F1F5F9', borderRadius: 6 }}>
+                <Text style={{ fontSize: 15, color: '#64748B' }}>适用：背景可控、目标简单、规则明确</Text>
+            </Box>
+        </Box>
+        <Box style={{ width: 2, background: '#E2E8F0', margin: '0 0' }} />
+        <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: 24, border: '1px solid #EA580C', flexDirection: 'column', gap: 14 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                <Box style={{ width: 40, height: 40, borderRadius: 8, background: '#FFF7ED', justifyContent: 'center', alignItems: 'center' }}>
+                    <FAIcon name='brain' style={{ fill: '#EA580C', width: 24, height: 24 }} />
+                </Box>
+                <Text style={{ fontSize: 24, color: '#EA580C', fontWeight: 'bold' }}>深度学习</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#64748B' }}>CNN / YOLO / U-Net / Transformer 等</Text>
+            <Box style={{ flexDirection: 'column', gap: 8 }}>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ 泛化强——抗干扰、适应变化</Text>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ 多类别复杂场景一次搞定</Text>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ 精度上限高——数据够就好</Text>
+                <Text style={{ fontSize: 17, color: '#15803D' }}>✓ 开发效率高——不用逐场景调参</Text>
+            </Box>
+            <Box style={{ flexDirection: 'column', gap: 6, marginTop: 8 }}>
+                <Text style={{ fontSize: 17, color: '#EA580C' }}>✗ 需大量标注数据（500+张起步）</Text>
+                <Text style={{ fontSize: 17, color: '#EA580C' }}>✗ 黑盒——出错难定位</Text>
+                <Text style={{ fontSize: 17, color: '#EA580C' }}>✗ 需 GPU 推理，部署成本高</Text>
+            </Box>
+            <Box style={{ marginTop: 'auto', padding: '10px 14px', background: '#FFF7ED', borderRadius: 6 }}>
+                <Text style={{ fontSize: 15, color: '#9A3412' }}>适用：目标复杂、类别多、环境多变</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ marginTop: 16, padding: '14px 20px', background: '#0F172A', borderRadius: 8, flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+        <FAIcon name='handshake' style={{ fill: '#EA580C', width: 28, height: 28 }} />
+        <Text style={{ fontSize: 18, color: '#E2E8F0', lineHeight: 1.5 }}>
+            <span style={{ color: '#EA580C', fontWeight: 'bold' }}>最优解是组合</span>：传统算法做粗筛 + 深度学习做精判。先传统跑通基线，再按需引入 DL 提升难例。
+        </Text>
+    </Box>
+</Slide>

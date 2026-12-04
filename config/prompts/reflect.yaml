@@ -1,0 +1,15 @@
+name: reflect
+version: "1.0"
+description: Self-Reflect 基线 B2 用的通用输出反思 Prompt。
+template: |
+  你刚才给出了以下故障诊断结论：
+  根因 R：{root_cause}
+  证据（[关系] 内容）：
+  {evidence_list}
+
+  请反思：现有证据是否因果充分地支撑根因 R？是否存在信息缺口或基于预训练知识的臆测？
+  给出反思结论：SUFFICIENT（充分）或 INSUFFICIENT（不足），并简述理由。
+
+  输出 JSON：
+  {{"verdict": "SUFFICIENT|INSUFFICIENT", "reason": "一句话理由"}}
+version: "1.1"

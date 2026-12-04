@@ -1,0 +1,54 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>图像分割：语义 vs 实例</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: 20, flex: 1 }}>
+        <Box style={{ flexDirection: 'row', gap: 24 }}>
+            <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: 24, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 14 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                    <Box style={{ width: 36, height: 36, borderRadius: 8, background: '#FFF7ED', justifyContent: 'center', alignItems: 'center' }}>
+                        <FAIcon name='layer-group' style={{ fill: '#EA580C', width: 22, height: 22 }} />
+                    </Box>
+                    <Text style={{ fontSize: 24, color: '#0F172A', fontWeight: 'bold' }}>语义分割</Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.6 }}>
+                    每个像素打一个<span style={{ fontWeight: 'bold' }}>类别标签</span>——"这一片是金属，那一片是背景"
+                </Text>
+                <Box style={{ padding: '12px 16px', background: '#F8FAFC', borderRadius: 6, border: '1px solid #E2E8F0' }}>
+                    <Text style={{ fontSize: 16, color: '#64748B' }}>3 个螺丝紧挨在一起 → 标记为一片"螺丝区域"，<span style={{ color: '#EA580C', fontWeight: 'bold' }}>不区分个体</span></Text>
+                </Box>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 16, color: '#15803D' }}>✓ 适合：前景/背景分离、区域提取</Text>
+                    <Text style={{ fontSize: 16, color: '#15803D' }}>✓ 适合：材料涂层覆盖率测量</Text>
+                    <Text style={{ fontSize: 16, color: '#EA580C' }}>✗ 不适合：需要数出"几个"的场景</Text>
+                </Box>
+            </Box>
+            <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: 24, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 14 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                    <Box style={{ width: 36, height: 36, borderRadius: 8, background: '#F0FDF4', justifyContent: 'center', alignItems: 'center' }}>
+                        <FAIcon name='object-group' style={{ fill: '#15803D', width: 22, height: 22 }} />
+                    </Box>
+                    <Text style={{ fontSize: 24, color: '#0F172A', fontWeight: 'bold' }}>实例分割</Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.6 }}>
+                    每个像素既打<span style={{ fontWeight: 'bold' }}>类别标签</span>，又分<span style={{ fontWeight: 'bold' }}>个体编号</span>——"螺丝A、螺丝B、螺丝C"
+                </Text>
+                <Box style={{ padding: '12px 16px', background: '#F8FAFC', borderRadius: 6, border: '1px solid #E2E8F0' }}>
+                    <Text style={{ fontSize: 16, color: '#64748B' }}>3 个螺丝紧挨在一起 → <span style={{ color: '#15803D', fontWeight: 'bold' }}>分别标记为 3 个独立掩码</span></Text>
+                </Box>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 16, color: '#15803D' }}>✓ 适合：需要同时计数和精确轮廓</Text>
+                    <Text style={{ fontSize: 16, color: '#15803D' }}>✓ 适合：每个零件独立尺寸测量</Text>
+                    <Text style={{ fontSize: 16, color: '#EA580C' }}>✗ 计算量更大，速度更慢</Text>
+                </Box>
+            </Box>
+        </Box>
+        <Box style={{ background: '#0F172A', borderRadius: 8, padding: '16px 24px', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+            <FAIcon name='lightbulb' style={{ fill: '#EA580C', width: 28, height: 28 }} />
+            <Text style={{ fontSize: 18, color: '#E2E8F0', lineHeight: 1.5 }}>
+                <span style={{ color: '#EA580C', fontWeight: 'bold' }}>选型口诀：</span>只分"是什么"→ 语义分割；还要分"第几个"→ 实例分割。工厂中 <span style={{ fontWeight: 'bold' }}>70% 的分割需求语义分割就够了</span>。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

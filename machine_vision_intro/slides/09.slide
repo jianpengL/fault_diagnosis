@@ -1,0 +1,49 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>OCR 文字识别</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 32, flex: 1 }}>
+        <Box style={{ width: '40%', flexDirection: 'column', gap: 18, justifyContent: 'center' }}>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 22, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, color: '#7C3AED', fontWeight: 'bold' }}>输出是什么</Text>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.6 }}>
+                    图像中的<span style={{ fontWeight: 'bold' }}>文字 → 文本字符串</span>，含位置坐标
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    例如：拍标签 → "SN:202311040056, Batch:A12, Date:2026-11"
+                </Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 22, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#7C3AED', fontWeight: 'bold' }}>适合的工业场景</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· <span style={{ fontWeight: 'bold' }}>序列号读取</span>→ 产品追溯</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· <span style={{ fontWeight: 'bold' }}>标签/铭牌识别</span>→ 物料匹配</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· <span style={{ fontWeight: 'bold' }}>条码/二维码</span>补充（条码损坏时）</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· 仪表盘读数自动记录</Text>
+                </Box>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 18, justifyContent: 'center' }}>
+            <Box style={{ background: '#0F172A', borderRadius: 8, padding: 20, flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>优点</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 开源方案成熟（PaddleOCR 等）</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 中英文混合识别能力强</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 直接输出可用的结构化文本</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 与 MES/ERP 系统对接自然</Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 20, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>缺点</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>弯曲/变形文字</span>识别率骤降</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>低对比度</span>刻印（激光打标）困难</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 易混淆字符：O/0、I/1、S/5、B/8</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 反光表面导致成像不清</Text>
+            </Box>
+            <Box style={{ padding: '12px 16px', background: '#FDF4FF', borderRadius: 8, border: '1px solid #E9D5FF' }}>
+                <Text style={{ fontSize: 16, color: '#7C3AED', lineHeight: 1.5 }}>
+                    <span style={{ fontWeight: 'bold' }}>工业建议：</span>能贴条码就别用 OCR；OCR 是条码不可用时的<span style={{ fontWeight: 'bold' }}>补充方案</span>，不是首选。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

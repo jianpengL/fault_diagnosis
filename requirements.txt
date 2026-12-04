@@ -1,0 +1,50 @@
+# 核心依赖（锁定版本以保证可复现性）
+# Python >= 3.10
+
+# ---- 数值与图结构 ----
+numpy>=1.26,<2.3
+networkx>=3.0
+scipy>=1.11
+
+# ---- LLM / Agent ----
+langgraph>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+# LLM 推理后端走 OpenAI 兼容端点（src/llm_client.py，requests 实现）：
+#   vLLM（AutoDL/WSL2, :8000/v1）或 Ollama（:11434/v1），切换后端只改 settings
+requests>=2.31
+
+# ---- 嵌入与向量库 ----
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+
+# ---- GNN ----
+torch>=2.2.0
+torchvision>=0.17.0      # PyG 2.8+ lazy loader 隐式依赖
+torch-geometric>=2.4.0   # 若安装困难，代码含纯 PyTorch fallback
+
+# ---- 参数优化 ----
+bayesian-optimization>=1.4.0
+scikit-learn>=1.4.0      # PCA, metrics
+
+# ---- RL ----
+trl>=0.12.0
+torch>=2.2.0
+
+# ---- 日志解析 ----
+drain3>=0.0.9
+
+# ---- 后端 / 前端 / 可视化 ----
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.30
+plotly>=5.20
+pandas>=2.0
+matplotlib>=3.8
+
+# ---- 统计检验 ----
+statsmodels>=0.14.0
+
+# ---- 工具 ----
+PyYAML>=6.0
+tqdm>=4.66

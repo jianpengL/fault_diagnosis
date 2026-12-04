@@ -1,0 +1,59 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>现场干扰：工厂不是实验室</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 24, flex: 1 }}>
+        <Box style={{ width: '48%', flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 22, color: '#334155', fontWeight: 'bold' }}>五大干扰源</Text>
+            <Box style={{ flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='sun' style={{ fill: '#EA580C', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>光照变化</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>日间/夜间、厂房窗户、相邻工位灯光 → 同一物体不同灰度</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='tint' style={{ fill: '#2563EB', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>反光 / 阴影</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>金属表面反光、零件投影 → 假缺陷 / 掩盖缺陷</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='arrows-alt' style={{ fill: '#7C3AED', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>位置 / 角度偏移</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>传送带抖动、零件放置不固定 → 检测框漂移</Text>
+                    </Box>
+                </Box>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
+            <Box style={{ flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='wind' style={{ fill: '#15803D', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>粉尘 / 油污</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>镜头脏污 → 图像模糊、伪影 → 误判</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='bug' style={{ fill: '#EA580C', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>产品本身变化</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>批次色差、批次尺寸微调 → 模型泛化不足</Text>
+                    </Box>
+                </Box>
+            </Box>
+            <Box style={{ background: '#0F172A', borderRadius: 8, padding: 20, flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>应对策略</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>封闭光路</span>：加遮光罩，隔绝环境光</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>结构光 / 同轴光</span>：消除反光</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>数据增强</span>：训练时模拟干扰</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>定期维护</span>：清洁镜头、校准位置</Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

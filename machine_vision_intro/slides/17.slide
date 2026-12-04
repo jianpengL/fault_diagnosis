@@ -1,0 +1,81 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>常见误区</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 24, flex: 1 }}>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 18, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                    <FAIcon name='times-circle' style={{ fill: '#EA580C', width: 22, height: 22 }} />
+                    <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>误区 1</Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.5 }}>
+                    "深度学习万能，上了 DL 就能解决一切"
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    实际：背景可控时传统算法更快更稳。DL 是工具不是银弹。
+                </Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 18, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                    <FAIcon name='times-circle' style={{ fill: '#EA580C', width: 22, height: 22 }} />
+                    <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>误区 2</Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.5 }}>
+                    "先选算法再拍图"
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    实际：光学方案决定上限。图拍不清，再好的算法也白搭。
+                </Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 18, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                    <FAIcon name='times-circle' style={{ fill: '#EA580C', width: 22, height: 22 }} />
+                    <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>误区 3</Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.5 }}>
+                    "mAP 99% 就可以上线了"
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    实际：测试集不代表产线。0.1% 漏检 = 1000 件中 1 件流出。
+                </Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 18, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                    <FAIcon name='times-circle' style={{ fill: '#EA580C', width: 22, height: 22 }} />
+                    <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>误区 4</Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.5 }}>
+                    "标注数据越多越好"
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    实际：标注质量 &gt; 数量。500 张精标 &gt; 5000 张粗标。
+                </Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 18, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                    <FAIcon name='times-circle' style={{ fill: '#EA580C', width: 22, height: 22 }} />
+                    <Text style={{ fontSize: 20, color: '#EA580C', fontWeight: 'bold' }}>误区 5</Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.5 }}>
+                    "上线了就不用管了"
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    实际：产品迭代、光源衰减、镜头脏污都会让模型退化。
+                </Text>
+            </Box>
+            <Box style={{ background: '#0F172A', borderRadius: 8, padding: 18, flexDirection: 'column', gap: 10 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                    <FAIcon name='check-circle' style={{ fill: '#15803D', width: 22, height: 22 }} />
+                    <Text style={{ fontSize: 20, color: '#15803D', fontWeight: 'bold' }}>正确思路</Text>
+                </Box>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>
+                    先分析需求 → 定光学方案 → 跑传统算法基线 → 按需引入 DL → 现场持续迭代
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

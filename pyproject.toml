@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal-robust-fault-diagnosis"
+version = "0.1.0"
+description = "面向证据溯源的运维故障诊断因果鲁棒性认证方法（VRC + GNN + RL）"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["config*", "src*", "experiments*"]

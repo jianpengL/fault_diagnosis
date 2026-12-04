@@ -1,0 +1,48 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>关键点检测</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 32, flex: 1 }}>
+        <Box style={{ width: '40%', flexDirection: 'column', gap: 18, justifyContent: 'center' }}>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 22, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, color: '#15803D', fontWeight: 'bold' }}>输出是什么</Text>
+                <Text style={{ fontSize: 18, color: '#334155', lineHeight: 1.6 }}>
+                    一组<span style={{ fontWeight: 'bold' }}>(x, y) 坐标点</span>，每个点有语义标签
+                </Text>
+                <Text style={{ fontSize: 16, color: '#64748B', lineHeight: 1.5 }}>
+                    例如：PCB 板的 4 个角点 (120,80)、(890,82)、(888,610)、(122,608) → 用于定位和校正
+                </Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 22, border: '1px solid #E2E8F0', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#15803D', fontWeight: 'bold' }}>适合的工业场景</Text>
+                <Box style={{ flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· <span style={{ fontWeight: 'bold' }}>对位贴合</span>：屏幕与外壳对齐</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· <span style={{ fontWeight: 'bold' }}>装配引导</span>：螺丝孔位定位</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· <span style={{ fontWeight: 'bold' }}>姿态估计</span>：零件朝向判断</Text>
+                    <Text style={{ fontSize: 17, color: '#334155' }}>· <span style={{ fontWeight: 'bold' }}>焊点/标记点定位</span></Text>
+                </Box>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 18, justifyContent: 'center' }}>
+            <Box style={{ background: '#0F172A', borderRadius: 8, padding: 20, flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>优点</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 输出极简——就是坐标，直接可用于控制</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 速度快——比分割轻量得多</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 精度高——亚像素级定位可达</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 与机械系统对接简单</Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 20, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>缺点</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 只给点位，<span style={{ fontWeight: 'bold' }}>不描述完整形状</span></Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 关键点被遮挡时容易丢失</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 需要明确定义"什么是关键点"</Text>
+            </Box>
+            <Box style={{ padding: '12px 16px', background: '#F0FDF4', borderRadius: 8, border: '1px solid #BBF7D0' }}>
+                <Text style={{ fontSize: 16, color: '#15803D', lineHeight: 1.5 }}>
+                    <span style={{ fontWeight: 'bold' }}>工厂实战：</span>很多对位/贴合场景，<span style={{ fontWeight: 'bold' }}>传统模板匹配</span>就能做关键点定位，不需要深度学习。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

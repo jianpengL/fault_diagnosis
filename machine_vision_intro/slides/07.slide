@@ -1,0 +1,57 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>分割的优缺点与工业场景</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 32, flex: 1 }}>
+        <Box style={{ width: '48%', flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+            <Box style={{ background: '#0F172A', borderRadius: 8, padding: 20, flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>优点</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>像素级精度</span>——可精确到每个像素的边界</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 可做<span style={{ fontWeight: 'bold' }}>尺寸测量</span>（像素→实际尺寸换算）</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 不规则形状也能完整勾勒</Text>
+                <Text style={{ fontSize: 17, color: '#E2E8F0', lineHeight: 1.6 }}>· 适合需要面积/比例计算的场合</Text>
+            </Box>
+            <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: 20, border: '1px solid #EA580C', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 22, color: '#EA580C', fontWeight: 'bold' }}>缺点</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 计算量大——推理速度慢于检测</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· <span style={{ fontWeight: 'bold' }}>标注成本极高</span>——需逐像素画掩码</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 边缘精度受图像分辨率限制</Text>
+                <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.6 }}>· 训练数据制作周期长</Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 22, color: '#334155', fontWeight: 'bold' }}>典型工业应用</Text>
+            <Box style={{ flexDirection: 'column', gap: 12 }}>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='ruler' style={{ fill: '#2563EB', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>精密尺寸测量</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>分割出零件轮廓 → 像素换算 → 外径/内径/圆度</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='exclamation-circle' style={{ fill: '#EA580C', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>缺陷区域量化</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>分割出划痕/锈蚀区域 → 计算面积 → 判断是否超标</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='fill-drip' style={{ fill: '#7C3AED', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>涂层/镀层覆盖率</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>分割出涂层区域 → 算占比 → 判定合格率</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: 16, background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
+                    <FAIcon name='cut' style={{ fill: '#15803D', width: 24, height: 24, marginTop: 2 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 18, color: '#0F172A', fontWeight: 'bold' }}>自动分割裁切</Text>
+                        <Text style={{ fontSize: 16, color: '#64748B' }}>分割出目标 → 生成切割路径 → 指导机械臂</Text>
+                    </Box>
+                </Box>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

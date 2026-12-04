@@ -1,0 +1,79 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#F8FAFC', padding: '60px 60px 60px 60px', flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'column', marginBottom: 20 }}>
+        <Text style={{ fontSize: 36, color: '#0F172A', fontWeight: 'bold' }}>四大任务一图对比</Text>
+        <Box style={{ height: 2, width: '100%', background: '#E2E8F0', marginTop: 12 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+        <Table
+            style={{ width: '100%', height: '100%' }}
+            defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#334155' }}
+            defaultCellStyle={{
+                border: {
+                    left: { width: 1, color: '#E2E8F0' },
+                    right: { width: 1, color: '#E2E8F0' },
+                    top: { width: 1, color: '#E2E8F0' },
+                    bottom: { width: 1, color: '#E2E8F0' },
+                },
+                padding: { top: 10, bottom: 10, left: 8, right: 8 },
+            }}
+            cells={[
+                [
+                    { text: '维度', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0F172A' } } },
+                    { text: '目标检测', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0F172A' } } },
+                    { text: '图像分割', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0F172A' } } },
+                    { text: '关键点检测', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0F172A' } } },
+                    { text: 'OCR', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#0F172A' } } },
+                ],
+                [
+                    { text: '输出格式', textStyle: { bold: true, color: '#64748B' } },
+                    { text: '矩形框+类别' },
+                    { text: '像素掩码' },
+                    { text: '坐标点集合' },
+                    { text: '文本字符串' },
+                ],
+                [
+                    { text: '精度', textStyle: { bold: true, color: '#64748B' }, cellStyle: { background: { color: '#F8FAFC' } } },
+                    { text: '框级', cellStyle: { background: { color: '#F8FAFC' } } },
+                    { text: '像素级', cellStyle: { background: { color: '#F8FAFC' } } },
+                    { text: '亚像素级', cellStyle: { background: { color: '#F8FAFC' } } },
+                    { text: '字符级', cellStyle: { background: { color: '#F8FAFC' } } },
+                ],
+                [
+                    { text: '速度', textStyle: { bold: true, color: '#64748B' } },
+                    { text: '快 (30+ FPS)', textStyle: { color: '#15803D' } },
+                    { text: '中等偏慢', textStyle: { color: '#EA580C' } },
+                    { text: '快', textStyle: { color: '#15803D' } },
+                    { text: '中等', textStyle: { color: '#EA580C' } },
+                ],
+                [
+                    { text: '标注成本', textStyle: { bold: true, color: '#64748B' }, cellStyle: { background: { color: '#F8FAFC' } } },
+                    { text: '低（画框）', cellStyle: { background: { color: '#F8FAFC' } }, textStyle: { color: '#15803D' } },
+                    { text: '极高（画掩码）', cellStyle: { background: { color: '#F8FAFC' } }, textStyle: { color: '#EA580C' } },
+                    { text: '低（标点）', cellStyle: { background: { color: '#F8FAFC' } }, textStyle: { color: '#15803D' } },
+                    { text: '中（标文本框）', cellStyle: { background: { color: '#F8FAFC' } }, textStyle: { color: '#EA580C' } },
+                ],
+                [
+                    { text: '典型工业场景', textStyle: { bold: true, color: '#64748B' } },
+                    { text: '计数、缺陷定位' },
+                    { text: '尺寸测量、面积' },
+                    { text: '对位、装配引导' },
+                    { text: '序列号、标签' },
+                ],
+                [
+                    { text: '能否替代人眼', textStyle: { bold: true, color: '#64748B' }, cellStyle: { background: { color: '#F8FAFC' } } },
+                    { text: '部分', cellStyle: { background: { color: '#F8FAFC' } } },
+                    { text: '是（更高精度）', cellStyle: { background: { color: '#F8FAFC' } }, textStyle: { color: '#15803D' } },
+                    { text: '是', cellStyle: { background: { color: '#F8FAFC' } }, textStyle: { color: '#15803D' } },
+                    { text: '是', cellStyle: { background: { color: '#F8FAFC' } }, textStyle: { color: '#15803D' } },
+                ],
+                [
+                    { text: '推荐首选级', textStyle: { bold: true, color: '#64748B' } },
+                    { text: '★★★★★', textStyle: { color: '#EA580C', bold: true } },
+                    { text: '★★★', textStyle: { color: '#EA580C' } },
+                    { text: '★★★★', textStyle: { color: '#EA580C' } },
+                    { text: '★★★', textStyle: { color: '#EA580C' } },
+                ],
+            ]}
+        />
+    </Box>
+</Slide>
